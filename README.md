@@ -2,6 +2,8 @@
 
 ### Product-minded frontend engineer building premium digital experiences.
 
+[![Asterra CI](https://github.com/abdou1lalmi/asterra-studio-portfolio/actions/workflows/ci.yml/badge.svg)](https://github.com/abdou1lalmi/asterra-studio-portfolio/actions/workflows/ci.yml) [![MIDA DZ CI](https://github.com/abdou1lalmi/mida-dz-pwa-web/actions/workflows/ci.yml/badge.svg)](https://github.com/abdou1lalmi/mida-dz-pwa-web/actions/workflows/ci.yml) [![FINANCE CI](https://github.com/abdou1lalmi/FINANCE/actions/workflows/ci.yml/badge.svg)](https://github.com/abdou1lalmi/FINANCE/actions/workflows/ci.yml)
+
 I help brands and ambitious teams turn complex ideas into clear, fast, high-trust digital products. My work sits at the intersection of **frontend craft, interaction design, and product thinking** — from editorial websites that make a strong first impression to focused workflows people use every day.
 
 [**Explore selected work**](#selected-work) · [**Browse all repositories**](https://github.com/abdou1lalmi?tab=repositories) · [**Start a conversation**](https://github.com/abdou1lalmi)
